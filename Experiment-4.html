@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Hotel room</title>
+
+  </head>
+  <body>
+    <fieldset>
+      <header style="text-align-last: center">
+        <h1>Hotel Room Booking Form</h1>
+      </header>
+      <form href="https://in.bookmyshow.com/">
+        <label for="name">Full Name:</label>
+        <input type="text" name="name" id="name" required /><br /><br />
+
+        <label for="email">Email:</label>
+        <input type="email" name="email" id="email" required /><br /><br />
+        <label for="phone">Phone :</label>
+        <input type="tel" name="phone" id="phone" required /><br /><br />
+        <label for="date">Check-in Date:</label>
+        <input type="date" name="date" id="date" required /><br /><br />
+        <label for="time">Check-out Date:</label>
+        <input type="date" name="time" id="time" required /><br /><br />
+        <label for="roomtype">Room Type:</label>
+        <select name="roomtype" id="roomtype">
+          <option value="single">Single Room</option>
+          <option value="double">Double Room</option>
+          <option value="suite">Suite</option></select
+        ><br /><br />
+        <label for="guests">Number of Guests:</label>
+        <input
+          type="number"
+          name="guests"
+          id="guests"
+          min="1"
+          required
+        /><br /><br />
+        <label for="request">Special Requests:</label>
+        <br><br>
+        <textarea name="request" id="request"></textarea><br /><br />
+
+        <button type="submit">Book Now</button>
+        <button type="clear">
+          Clear
+
+          <form></form>
+        </button>
+      </form>
+    </fieldset>
+ <footer>
+        <h3> Student Details</h3>
+        <p>
+            <b>Name:</b>Deepanshu Kumar <br>
+            <b>Class and Section:</b> CSE DS-1<br>
+            <b>Admission Number:</b>2026B15410011<br>
+        </p>
+    </footer>
+  </body>
+</html>
